@@ -4,6 +4,10 @@ All notable changes to **Modulus Composer** (`inengine/modulus-composer`) will b
 
 ## Unreleased
 
+### Added
+
+- Laravel Boost guideline and skill about this module
+
 ## 0.1.0-beta.2 - 2026-11-20
 
 ### Changed
