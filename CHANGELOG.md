@@ -6,6 +6,7 @@ All notable changes to **Modulus Composer** (`inengine/modulus-composer`) will b
 
 ### Added
 
+* Requiring a branch such as `dev-main` keeps that constraint. Before, it wrote the invalid `~dev-main` (fixed in `inengine/modulus`)
 - Laravel Boost guideline and skill about this module
 
 ## 0.1.0-beta.2 - 2026-11-20
