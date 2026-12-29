@@ -46,7 +46,7 @@ final class ComposerModuleClient
         $this->hooks->afterAcquire($package);
 
         if ($enable) {
-            $this->modules->enable($package);
+            $this->modules->enableAll([$package]); // And what it needs, first.
         }
     }
 

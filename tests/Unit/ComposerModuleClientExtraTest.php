@@ -19,7 +19,7 @@ it('requires with --enable after publish', function () {
     $modules = Mockery::mock(ModuleRepository::class);
     $modules->shouldReceive('discover')->once()->andReturn(1);
     $modules->shouldReceive('publish')->once()->with('inengine/alert');
-    $modules->shouldReceive('enable')->once()->with('inengine/alert');
+    $modules->shouldReceive('enableAll')->once()->with(['inengine/alert'])->andReturn(['inengine/alert']);
 
     $client = new ComposerModuleClient(
         $runner,
